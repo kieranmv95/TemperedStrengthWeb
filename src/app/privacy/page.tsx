@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 export default function PrivacyPage() {
-  const lastUpdated = "14 January 2026";
+  const lastUpdated = "18 November 2026";
 
   return (
     <main className="min-h-screen bg-[#0a0a0a] text-white">
@@ -106,6 +106,31 @@ export default function PrivacyPage() {
                 email address, or precise location).
               </p>
 
+              <p className="leading-relaxed mt-4">
+                <strong className="text-white">Anonymised data:</strong> We
+                store anonymised data to operate and improve the App. It is not
+                linked to your name, email address, or an account, and it is
+                not used to identify you.
+              </p>
+
+              <p className="leading-relaxed mt-4">
+                <strong className="text-white">
+                  Apple Health and Health Connect:
+                </strong>{" "}
+                You can choose to connect Apple Health on iOS or Health Connect
+                on Android. We only connect with your explicit permission. If
+                you allow it, the App retrieves two values: your age and your
+                resting heart rate. We do not read any other data from Apple
+                Health or Health Connect, including workouts, sleep, body
+                measurements, or location.
+              </p>
+              <p className="leading-relaxed mt-4">
+                The App works without this connection. You can refuse permission
+                when asked, and you can turn it off later in your device
+                settings. When you withdraw permission, the App stops retrieving
+                those values.
+              </p>
+
               <h3 className="text-lg font-medium text-white mt-6 mb-3">
                 2.2 Information Collected Through the Website
               </h3>
@@ -144,9 +169,10 @@ export default function PrivacyPage() {
                   do not collect or track your location
                 </li>
                 <li>
-                  <strong className="text-white">No Health Data:</strong> We do
-                  not integrate with Apple Health or collect health-related data
-                  from your device
+                  <strong className="text-white">No other health data:</strong>{" "}
+                  We do not read health data unless you explicitly connect Apple
+                  Health or Health Connect. When you do, we only retrieve your
+                  age and resting heart rate
                 </li>
                 <li>
                   <strong className="text-white">No Advertising:</strong> We do
@@ -178,8 +204,14 @@ export default function PrivacyPage() {
                 </li>
                 <li>
                   <strong className="text-white">App Improvement:</strong> To
-                  analyse crash reports and fix bugs to improve the App
-                  experience
+                  analyse crash reports and anonymised data, and to fix bugs, so
+                  we can improve the App
+                </li>
+                <li>
+                  <strong className="text-white">Health connection:</strong> If
+                  you allow it, to use the age and resting heart rate you share
+                  from Apple Health or Health Connect inside the App. We do not
+                  sell this data or use it for advertising
                 </li>
                 <li>
                   <strong className="text-white">Communications:</strong> To
@@ -286,15 +318,22 @@ export default function PrivacyPage() {
                 6. Data Storage and Security
               </h2>
               <p className="leading-relaxed">
-                We do not store personal user data on our own servers. All
-                subscription data is managed by Apple and RevenueCat. Email
-                addresses collected via our Website are stored securely by
-                Resend.
+                We store anonymised data to operate and improve the App. That
+                data is not linked to your name, email address, or an account,
+                and it is not used to identify you. We do not store personal
+                data that identifies you on our own servers. Subscription data
+                is managed by Apple and RevenueCat. Email addresses collected
+                via our Website are stored securely by Resend.
               </p>
               <p className="leading-relaxed mt-4">
                 Workout progress and preferences are stored locally on your
                 device and are not transmitted to our servers. If you delete the
                 App, this local data will be removed.
+              </p>
+              <p className="leading-relaxed mt-4">
+                Age and resting heart rate are retrieved from Apple Health or
+                Health Connect only when you give explicit permission. We do not
+                receive any other information from those services.
               </p>
             </section>
 
@@ -323,6 +362,18 @@ export default function PrivacyPage() {
                 Retained by PostHog according to their retention settings and
                 applicable policies. We configure our analytics to collect only
                 anonymised, manually captured events for product improvement.
+              </p>
+              <p className="leading-relaxed mt-4">
+                <strong className="text-white">Anonymised data:</strong>{" "}
+                Retained to operate and improve the App. It is not linked to an
+                identifiable person.
+              </p>
+              <p className="leading-relaxed mt-4">
+                <strong className="text-white">
+                  Apple Health and Health Connect:
+                </strong>{" "}
+                Age and resting heart rate are read only while you allow access.
+                If you withdraw permission, the App stops retrieving them.
               </p>
             </section>
 
