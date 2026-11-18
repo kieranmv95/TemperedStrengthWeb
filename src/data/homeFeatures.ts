@@ -55,7 +55,7 @@ export const homeFeatures: HomeFeature[] = [
     label: "Tempered Daily",
     title: "A new week every Monday",
     description:
-      "Coming soon. Seven sessions a week, each with RX and Scaled versions. Do the days you can. Weeks are themed, and the theme changes, from strength to metcon and the work in between, to build a well-rounded athlete. Pro opens the full week. Free accounts will see the shape of the day, then a lock.",
+      "Seven sessions a week, each with RX and Scaled versions. Do the days you can. Weeks are themed, and the theme changes, from strength to metcon and the work in between, to build a well-rounded athlete. Pro opens the full week. Free accounts see the shape of the day, then a lock.",
     mockup: "/iphone-mockups/daily-program-screen-portrait.png",
     mockupAlt: "Tempered Daily week view for The Big Three discovery block",
     icon: "daily",

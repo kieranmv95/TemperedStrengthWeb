@@ -17,7 +17,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 const siteDescription =
-  "Tempered Strength is a local-first training app for iOS and Android. 14 programmes (7 free), 168+ workouts, and 21 recovery flows, with logging, swaps, and tools that work on your phone. Tempered Daily is coming soon.";
+  "Tempered Strength is a local-first training app for iOS and Android. 14 programmes (7 free), 168+ workouts, and 21 recovery flows, with logging, swaps, and tools that work on your phone. Tempered Daily is live, with a new week every Monday.";
 
 export const metadata: Metadata = {
   title: "Tempered Strength | Gym Programs That Actually Work",

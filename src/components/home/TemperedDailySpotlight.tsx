@@ -249,7 +249,7 @@ export function TemperedDailySpotlight() {
               <span
                 className={`${styles.badge} inline-flex items-center rounded-full bg-[#FFBA6F] px-4 py-1.5 text-xs font-bold uppercase tracking-[0.2em] text-[#1A1108] shadow-[0_0_24px_rgba(255,186,111,0.45)]`}
               >
-                Coming soon
+                Now live
               </span>
               <span className="text-xs md:text-sm font-semibold uppercase tracking-[0.22em] text-[#FFCA91]">
                 {feature.label}
@@ -270,8 +270,8 @@ export function TemperedDailySpotlight() {
               data-reveal
               className={`${styles.reveal} mt-5 max-w-xl text-base md:text-lg text-neutral-200 leading-relaxed`}
             >
-              The biggest thing on the way. Not in the app yet. Seven sessions a
-              week, each with an RX and a Scaled version. Train the days you can.
+              Now in the app. Seven sessions a week, each with an RX and a Scaled
+              version. Train the days you can.
             </p>
             <ul className="mt-7 grid gap-3 sm:grid-cols-3">
               {points.map((point) => (
@@ -291,8 +291,8 @@ export function TemperedDailySpotlight() {
             >
               Each week has a theme, and the theme changes. Strength one block,
               a metcon the next, and something else after that. The aim is a
-              well-rounded athlete. Pro opens the full week. Free accounts will
-              see the shape of the day, then a lock.
+              well-rounded athlete. Pro opens the full week. Free accounts see
+              the shape of the day, then a lock.
             </p>
           </div>
 
@@ -310,7 +310,7 @@ export function TemperedDailySpotlight() {
               </div>
             </div>
             <p className="mt-3 text-center text-xs font-semibold uppercase tracking-[0.18em] text-[#FFCA91]">
-              Preview
+              In the app
             </p>
           </div>
         </div>

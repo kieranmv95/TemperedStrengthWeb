@@ -161,7 +161,7 @@ export default async function LinksPage() {
               <span className={styles.spot} aria-hidden="true" />
               <span className={styles.dailyBody}>
                 <span>
-                  <span className={styles.badge}>Coming soon</span>
+                  <span className={styles.badge}>Now live</span>
                   <p className={styles.dailyName}>Tempered Daily</p>
                   <h2 className={styles.dailyTitle}>A new week, every Monday</h2>
                 </span>

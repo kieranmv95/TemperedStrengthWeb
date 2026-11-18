@@ -154,7 +154,7 @@ export function Pricing() {
         on Instagram for a free coach upgrade. That unlocks skill workouts,
         Skills and Cues, and every mobility flow. It does not replace Pro
         for programmes or the rest of the Pro library, including Tempered
-        Daily when that launches.
+        Daily.
       </p>
     </Reveal>
   );
