@@ -46,7 +46,7 @@ export default async function JanuaryPage() {
   const platform = await getRequestPlatform();
 
   return (
-    <main className="relative min-h-screen overflow-x-hidden bg-[#0a0a0a] text-white">
+    <main className="relative min-h-screen overflow-x-clip bg-[#0a0a0a] text-white">
       <Atmosphere tone="focus" />
       <div className="fixed inset-0 z-[1] bg-[linear-gradient(rgba(255,186,111,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,186,111,0.03)_1px,transparent_1px)] bg-[size:64px_64px] pointer-events-none" />
 
