@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { DownloadCta } from "@/components/home/DownloadCta";
 import { FeatureBento } from "@/components/home/FeatureBento";
 import { HeroSection } from "@/components/home/HeroSection";
+import { JanuaryFreebieBanner } from "@/components/home/JanuaryFreebieBanner";
 import { Pricing } from "@/components/home/Pricing";
 import { ScreenFan } from "@/components/home/ScreenFan";
 import { SessionSpotlight } from "@/components/home/SessionSpotlight";
@@ -119,7 +120,9 @@ export function HomePage({ platform }: { platform: Platform }) {
       <div className="fixed inset-0 z-[1] bg-[linear-gradient(rgba(255, 186, 111,0.02)_1px,transparent_1px),linear-gradient(90deg,rgba(255, 186, 111,0.02)_1px,transparent_1px)] bg-[size:64px_64px] pointer-events-none" />
 
       <div className="relative z-10 max-w-6xl mx-auto px-4 py-8 md:py-12">
-        <SiteHeader className="mb-12 md:mb-16 animate-fade-in" />
+        <SiteHeader className="mb-8 md:mb-10 animate-fade-in" />
+
+        <JanuaryFreebieBanner />
 
         <HeroSection freeProgramCount={freeProgramCount} platform={platform} />
 

@@ -136,7 +136,7 @@ export const glossary: GlossaryTerm[] = [
     id: "term_019",
     term: "Box",
     definition:
-      "A Box is often the name given to a gym space, CrossFit intorduced this as many crossfit gyms are simply a box room with kit. For example: 'I will be at the box in 10 minutes'",
+      "Two meanings. A CrossFit gym is often called a box, because many of them started as a plain room with kit. For example: 'I will be at the box in 10 minutes'. It is also the plyo box you jump onto in a box jump. The sentence tells you which one.",
     category: "General",
   },
   {
@@ -155,16 +155,16 @@ export const glossary: GlossaryTerm[] = [
   },
   {
     id: "term_022",
-    term: "Pre",
+    term: "Pre-workout",
     definition:
-      "Pre-workout is a term used to describe pre-workout supplements. For example: 'I took a pre-workout before my workout'. Usually taken 15-30 minutes before a workout containing caffeine and other ingredients to enhance performance and energy.",
+      "Anything you take in the 15–30 minutes before training so you feel ready to work. Often a caffeine supplement, though a coffee and a banana count too. For example: 'I had a pre-workout before I started'.",
     category: "Nutrition",
   },
   {
     id: "term_023",
     term: "Post-workout",
     definition:
-      "Post-workout is a term used to describe post-workout supplements. For example: 'I took a post-workout after my workout'. Usually taken 15-30 minutes after a workout containing protein and other ingredients to help with recovery and muscle growth.",
+      "The meal, shake, or supplement you have after training. Protein and carbohydrate here help recovery, and the useful window is a few hours, not a 30-minute deadline. For example: 'I had a shake, then a proper meal'.",
     category: "Nutrition",
   },
   {
@@ -192,7 +192,7 @@ export const glossary: GlossaryTerm[] = [
     id: "term_027",
     term: "Pump",
     definition:
-      "Pump is a term used to describe the feeling of fullness in the muscles. Usually felt after a workout. It is a good sign of muscle growth and development.",
+      "The tight, full feeling in a muscle during or just after a set, from blood rushing into the tissue. It fades within an hour or so. A good pump feels satisfying, and it is not evidence that the muscle grew.",
     category: "Training",
   },
   {
@@ -204,23 +204,23 @@ export const glossary: GlossaryTerm[] = [
   },
   {
     id: "term_029",
-    term: "HIIT / Hit Training",
+    term: "HIIT",
     definition:
-      "HiiT is a term used to describe High-Intensity Interval Training. It is a form of interval training, typically combining short bursts of high-intensity exercise with longer periods of lower-intensity exercise.",
+      "High-Intensity Interval Training. Short bursts of hard work alternated with easier recovery. Tabata is one specific kind of HIIT. A session might be 40 seconds of work and 20 seconds of rest, repeated for several rounds.",
     category: "Training",
   },
   {
     id: "term_030",
     term: "Clips",
     definition:
-      "Clips are a type of equipment used to hold weights in place. They are often used in gyms to hold weights in place while you are working out. For example: 'I used clips to hold my weights in place'. Usually used for heavy weights on a standard barbell.",
+      "Spring clips that lock plates onto a bar so they cannot slide off mid-set. Also called collars. Put them on for squats, bench, and anything overhead. For example: 'Clip the bar before you take it out of the rack'.",
     category: "Equipment",
   },
   {
     id: "term_031",
     term: "Biscuit Plates",
     definition:
-      "A biscuit plate is usually a Tiny incremental weight plate used on a barbell (0.5kg, 1kg, 2kg). For example: 'I used a 0.5kg biscuit plate to add 0.5kg to my squat'. Usually used on a standard barbell.",
+      "A tiny plate, usually 0.5kg, 1kg, or 2kg, used to add a small jump to the bar. Also called fractional plates or change plates. For example: 'I added a 0.5kg biscuit to each side of the squat'.",
     category: "Equipment",
   },
   {
@@ -305,6 +305,251 @@ export const glossary: GlossaryTerm[] = [
     term: "Plateau",
     definition:
       "A point where your progress stalls despite continued training. Usually caused by the body adapting to the same stimulus. Overcome by changing variables like exercise selection, rep ranges, volume, or rest periods - which is why programs are designed to rotate these over time.",
+    category: "Training",
+  },
+  {
+    id: "term_044",
+    term: "RX / Scaled",
+    definition:
+      "RX means the workout as written: the load, reps, and movements on the board. Scaled is the same workout made lighter, shorter, or with an easier movement so you can finish in good positions. Scaling is how you train the session, not a lesser version of it.",
+    category: "Training",
+  },
+  {
+    id: "term_045",
+    term: "Metcon",
+    definition:
+      "Metabolic conditioning. The shorter, faster piece that raises your heart rate, often after the strength work. For example: a 12-minute AMRAP of rowing, burpees, and wall balls. The point is repeatable effort, not a max lift.",
+    category: "Training",
+  },
+  {
+    id: "term_046",
+    term: "Chipper",
+    definition:
+      "A for-time workout with a long list of movements you work through once, usually in big chunks. You 'chip away' at the list until it is done. For example: 50 pull-ups, 40 wall balls, 30 box jumps, 20 cleans, 10 burpees, done once, as fast as you can.",
+    category: "Training",
+  },
+  {
+    id: "term_047",
+    term: "Training Max",
+    definition:
+      "A working max used to set percentages, usually about 90% of your true one-rep max. Programs such as 5/3/1 calculate every set from it, so a bad day does not put you under a weight you cannot lift. It is a planning number, not a personal record.",
+    category: "Training",
+  },
+  {
+    id: "term_048",
+    term: "Working Set",
+    definition:
+      "A set that counts toward the session, done at the prescribed weight after you have warmed up. If the board says 5×5 at 100kg, those five sets are the working sets. The lighter sets before them are warm-up sets.",
+    category: "Training",
+  },
+  {
+    id: "term_049",
+    term: "Top Set / Back-off Set",
+    definition:
+      "The top set is the heaviest set of the session. Back-off sets are the lighter sets after it, used to add volume once the heavy work is done. A 5/3/1 day often finishes its top set as an AMRAP, then moves on.",
+    category: "Training",
+  },
+  {
+    id: "term_050",
+    term: "Training Split",
+    definition:
+      "How the week is divided between sessions. Common splits are push / pull / legs, upper / lower, full body, and a body-part split such as chest, back, and legs on separate days. The best split is the one you can repeat.",
+    category: "Training",
+  },
+  {
+    id: "term_051",
+    term: "Accessory",
+    definition:
+      "The smaller exercises after the main lift, used to build a weak point. Leg curls after squats, face pulls after bench, or extra pulling after deadlifts. They support the main lift. They do not replace it.",
+    category: "Training",
+  },
+  {
+    id: "term_052",
+    term: "Finisher",
+    definition:
+      "A short, hard block at the end of a session, once the main work is done. Often a circuit, an AMRAP, or a carry. It adds conditioning without taking over the session. Stop while your positions are still honest.",
+    category: "Training",
+  },
+  {
+    id: "term_053",
+    term: "Strict",
+    definition:
+      "A rep done with strength only, no swing, kip, or leg drive. A strict pull-up starts from a dead hang and finishes with the chin over the bar. A strict press moves the bar without a dip. Strict work is what makes the kipping versions safe.",
+    category: "Movements",
+  },
+  {
+    id: "term_054",
+    term: "Kipping",
+    definition:
+      "Using a hip and shoulder swing to help a pull-up, toes-to-bar, or muscle-up. The kip creates height so you can cycle reps in a workout. It is a skill of its own, and it needs a base of strict strength before you add volume.",
+    category: "Movements",
+  },
+  {
+    id: "term_055",
+    term: "Lockout",
+    definition:
+      "Finishing a rep with the joint fully extended. Arms straight overhead on a snatch or jerk, elbows locked on a press or muscle-up, hips and knees open on a deadlift. A rep without a lockout does not count.",
+    category: "Movements",
+  },
+  {
+    id: "term_056",
+    term: "Bracing",
+    definition:
+      "Taking a breath into the belly and tightening the trunk before a heavy rep, so the spine stays still while the legs and hips work. You brace before a squat, deadlift, or heavy press. A belt gives you something to brace against. It does not brace for you.",
+    category: "Movements",
+  },
+  {
+    id: "term_057",
+    term: "Hip Hinge",
+    definition:
+      "Pushing the hips back while the spine stays long, then standing by driving the hips forward. Deadlifts, Romanian deadlifts, and kettlebell swings are hinges. If the knees shoot forward and the back rounds, it has turned into a squat.",
+    category: "Movements",
+  },
+  {
+    id: "term_058",
+    term: "Hook Grip",
+    definition:
+      "Wrapping the thumb around the bar and then the fingers over the thumb. It keeps the bar from rolling out of the hands in a snatch or clean. It feels unpleasant at first. Chalk helps, and the discomfort fades as the grip gets used to it.",
+    category: "Movements",
+  },
+  {
+    id: "term_059",
+    term: "Bilateral",
+    definition:
+      "Training both limbs at the same time. A back squat, conventional deadlift, and barbell bench press are bilateral. Useful for moving heavy loads. Pair it with unilateral work so a stronger side cannot quietly do the whole lift.",
+    category: "Movements",
+  },
+  {
+    id: "term_060",
+    term: "Negative",
+    definition:
+      "The lowering phase trained on its own, usually slower than you could lift the weight. Jumping to the top of a pull-up and lowering for three seconds is a negative. It is the eccentric used as the exercise, and it is a way to build strength you do not have yet on the way up.",
+    category: "Movements",
+  },
+  {
+    id: "term_061",
+    term: "Plyometric",
+    definition:
+      "A jump or other explosive landing, such as a box jump or broad jump. You produce force quickly, then absorb it. Land quietly, stand up tall, and reset before the next rep. Stepping down from a high box saves the legs when the workout is long.",
+    category: "Movements",
+  },
+  {
+    id: "term_062",
+    term: "Bail",
+    definition:
+      "Missing a lift on purpose and getting out of the way. Dump a missed front squat forward, or push a missed jerk away and step back. Fighting a rep that is already gone is how people get hurt. Collars on, and space around the bar, make a bail safe.",
+    category: "Movements",
+  },
+  {
+    id: "term_063",
+    term: "Creatine",
+    definition:
+      "A supplement stored in muscle and used for short, hard efforts such as heavy sets and sprints. About 3–5g a day, taken consistently, is the useful dose. Timing matters less than taking it every day. Drink water with it. It is one of the few supplements with strong evidence behind it.",
+    category: "Nutrition",
+  },
+  {
+    id: "term_064",
+    term: "Protein",
+    definition:
+      "The macronutrient that repairs and builds muscle. A practical target while training is about 1.6–2.2g per kilogram of body weight each day, spread across meals. A palm-sized portion of meat, fish, eggs, dairy, or a solid plant source at each meal gets most people there.",
+    category: "Nutrition",
+  },
+  {
+    id: "term_065",
+    term: "Calorie Deficit / Surplus",
+    definition:
+      "A deficit means eating less energy than you burn, which is what reduces body weight. A surplus means eating more than you burn, which is what supports gaining muscle. Training decides what the weight change is made of. Intake decides the direction.",
+    category: "Nutrition",
+  },
+  {
+    id: "term_066",
+    term: "Active Recovery",
+    definition:
+      "Easy movement on a day off from hard training: a walk, a light cycle, or a mobility flow. It gets blood moving without adding another session you have to recover from. Passive rest, by contrast, is a day you simply do not train.",
+    category: "Training",
+  },
+  {
+    id: "term_067",
+    term: "Mobility",
+    definition:
+      "How far a joint can move while you still control it. Ankle, hip, and shoulder mobility decide whether a squat, overhead squat, or front rack is available. Flexibility is passive range. Mobility is that range when you are the one moving it.",
+    category: "Training",
+  },
+  {
+    id: "term_068",
+    term: "Olympic Bar",
+    definition:
+      "The standard barbell in a lifting gym. A men's bar weighs 20kg before any plates go on. A women's bar weighs 15kg and has a slightly narrower shaft. Count the bar when you add up a lift. The plates are not the whole weight.",
+    category: "Equipment",
+  },
+  {
+    id: "term_069",
+    term: "Bumper Plates",
+    definition:
+      "Rubber-coated plates that are safe to drop from overhead. Use them for snatches, cleans, and jerks, and anywhere the bar might leave your hands. Iron plates belong on lifts you lower with control, not on lifts you drop.",
+    category: "Equipment",
+  },
+  {
+    id: "term_070",
+    term: "Collars",
+    definition:
+      "The clips that lock plates onto the bar. Skill notes that say 'collars on' mean this. Without them, a tipped bar sheds weight to one side. Put a collar on each end before the first working set.",
+    category: "Equipment",
+  },
+  {
+    id: "term_071",
+    term: "Safeties",
+    definition:
+      "The bars or pins in a rack, set just under the bottom of a squat or bench, so a missed rep has somewhere to land. Set them so you can fail without the bar pinning you, and high enough that you do not hit them on a good rep.",
+    category: "Equipment",
+  },
+  {
+    id: "term_072",
+    term: "Lifting Belt",
+    definition:
+      "A stiff belt worn around the belly on heavy squats, pulls, and presses. You brace your trunk against it to hold a stronger position. It does not protect a back you have not braced. Most warm-up sets do not need one.",
+    category: "Equipment",
+  },
+  {
+    id: "term_073",
+    term: "Straps",
+    definition:
+      "Wrist straps that wrap the bar so grip lasts longer on heavy pulls such as deadlifts and rows. Use them when the back and hips are the point and the hands are the limiter. Wrist wraps are different: they support the wrist on a press, and they do not hold the bar for you.",
+    category: "Equipment",
+  },
+  {
+    id: "term_074",
+    term: "Chalk",
+    definition:
+      "Magnesium carbonate rubbed on the hands so the bar does not slip, especially for hook grip, pull-ups, and heavy pulls. Ask the gym before you use it. Some rooms allow a chalk ball and ban loose chalk.",
+    category: "Equipment",
+  },
+  {
+    id: "term_075",
+    term: "Work In",
+    definition:
+      "Sharing a rack, bench, or platform by taking turns between sets. Ask before you load their bar: 'Mind if I work in?' Then swap while the other person rests. Change the weight back when you leave their set.",
+    category: "General",
+  },
+  {
+    id: "term_076",
+    term: "Re-rack",
+    definition:
+      "Putting plates, bars, and dumbbells back where they came from before you leave the station. Strip the bar, return the plates to the right pegs, and leave the bench empty. The next person should find the kit as you found it.",
+    category: "General",
+  },
+  {
+    id: "term_077",
+    term: "Open Gym",
+    definition:
+      "Floor time outside a coached class, when you run your own session. You pick the rack, follow your program, and share equipment. Class time belongs to the class. Open gym is where a written program actually gets done.",
+    category: "General",
+  },
+  {
+    id: "term_078",
+    term: "Ego Lifting",
+    definition:
+      "Choosing a weight to look strong rather than one you can move with good positions. The usual signs are a squat that is a few inches high, a bench that needs a bounce off the chest, or a deadlift that rounds hard off the floor. The load on the bar only counts if the rep does.",
     category: "Training",
   },
 ];

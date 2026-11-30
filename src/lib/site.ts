@@ -6,6 +6,14 @@ export const GOOGLE_PLAY_URL =
 
 export const GOOGLE_PLAY_ENABLED = true;
 
+/**
+ * Home-screen banner for the January Tempered Daily freebie.
+ * Set to false to hide the banner. The /january page stays available.
+ */
+export const SHOW_JANUARY_FREEBIE_BANNER = true;
+
+export const JANUARY_FREEBIE_PATH = "/january";
+
 export const INSTAGRAM_URL = "https://www.instagram.com/temperedstrength/";
 
 export const TIKTOK_URL = "https://www.tiktok.com/@temperedstrength";
